@@ -11,7 +11,7 @@ export default function PartySchedule() {
       <h2>WHAT&apos;S THE PLAN?</h2><p>Here&apos;s what we&apos;ve got planned for a day full of fun!</p>
       <ol className="tl">{schedule.map((s) => <Item key={s.title} s={s} />)}</ol>
       <h3 className="end">Let&apos;s make Monit&apos;s day unforgettable!</h3>
-      <div className="parents"><b>Parents are welcome too!</b><br />Bring your little ones and stay to enjoy the celebration with us.</div>
+      {/* <div className="parents"><b>Parents are welcome too!</b><br />Bring your little ones and stay to enjoy the celebration with us.</div> */}
     </section>
   );
 }

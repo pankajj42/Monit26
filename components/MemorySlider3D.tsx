@@ -34,6 +34,10 @@ return (
         })}</div>
       </div>
       <div className="nav"><button onClick={() => go(-1)} aria-label="Previous memory">‹</button><button onClick={() => go(1)} aria-label="Next memory">›</button></div>
+      <div className="scroll-hint">
+          <span>Keep scrolling once you are done admiring him</span>
+          <span className="scroll-arrow">↓</span>
+        </div>
     </section>
   );
 }

@@ -32,7 +32,16 @@ export default function CountdownReveal() {
           onPointerUp={() => { y0.current = null; setPull(0); }} role="button" aria-label="Pull the ribbon" tabIndex={0}
           onKeyDown={(e) => e.key === "Enter" && (setOpen(true), burst())}>🎀</div>}
       </div>
+      <div>
       {!open && <p>Pull down the ribbon to reveal the party countdown!</p>}
+      
+      {open && (
+        <div className="scroll-hint">
+          <span>Continue scrolling for more fun</span>
+          <span className="scroll-arrow">↓</span>
+        </div>
+      )}
+      </div>
     </section>
   );
 }

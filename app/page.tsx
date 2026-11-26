@@ -53,7 +53,7 @@ export default function Page() {
           <div id="meet">
           <ScratchReveal />
           </div>
-          <GamesDeck />
+          {/* <GamesDeck /> */}
           <CountdownReveal />
           <MemorySlider3D />
           <TicketJigsaw />

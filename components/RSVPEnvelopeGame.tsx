@@ -75,6 +75,9 @@ export default function RSVPEnvelopeGame() {
           {err && <p className="err" role="alert">{err}</p>}
           {step === "write" && <button className="btn" onClick={fire}>FOLD MY NOTE INTO AN ENVELOPE</button>}
           <i className="flap t" /><i className="flap l" /><i className="flap r" /><i className="flap b" />
+          <div className="scroll-hint">
+          <span>Fill in to have more fun</span>
+        </div>
         </div>
       )}
       {showBoxes && (

@@ -40,6 +40,12 @@ export default function ScratchReveal() {
         <div className="date">{party.dateLabel}</div>
         <canvas ref={cv} className={done ? "fade" : ""} aria-label="Scratch card" />
       </div>
+      {done && (
+        <div className="scroll-hint">
+          <span>Scroll down to see what's in store for the party!</span>
+          <span className="scroll-arrow">↓</span>
+        </div>
+      )}
     </section>
   );
 }
