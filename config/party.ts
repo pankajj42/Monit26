@@ -16,7 +16,7 @@ export const party = {
   creator: "Pankaj Jangid",
   tapsToOpen: 15,
   assets: {
-    monit: "/images/monit-caricature.png",
+    monit: "/images/monit.png",
     monitCaricature: "/images/monit-caricature.png",
     song: "/audio/birthday-song.mp3",
   },
